@@ -249,5 +249,7 @@ Staff: hatchery and delivery records."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
